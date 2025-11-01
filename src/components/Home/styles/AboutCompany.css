@@ -1,0 +1,332 @@
+.about-company-section { max-width: 1400px; margin: 32px auto; padding: 0 20px; }
+.about-header { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.about-title { font-size: 35px; font-weight: 700; color: #333; margin: 0 0 12px; text-align: center; }
+.about-lead { color: #666; max-width: 760px; margin: 0 auto; text-align: center; line-height: 1.55; }
+.about-video { height: 380px; border-radius: 16px; margin-top: 14px; position: relative; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.08); background: url('https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat; max-width: 980px; width: 100%; }
+.about-video .play-button { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 64px; height: 64px; border: none; border-radius: 50%; background: radial-gradient(70% 70% at 50% 50%, #ff3333, #ca0100); cursor: pointer; box-shadow: 0 6px 14px rgba(202,1,0,0.35); }
+.about-video .play-button::before { content: ''; position: absolute; left: 52%; top: 50%; transform: translate(-50%, -50%); width: 0; height: 0; border-left: 16px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
+.about-video .play-button:hover { filter: brightness(1.05); }
+
+.blog-header { margin-top: 24px; display: flex; justify-content: space-between; align-items: center; }
+.blog-all { border: none; background: #f0f0f0; border-radius: 8px; padding: 12px 12px; cursor: pointer; }
+
+.blog-carousel-wrapper { position: relative; scrollbar-width: none;}
+.blog-carousel-wrapper::-webkit-scrollbar { display: none; }
+.blog-nav { position: absolute; right: 0; top: -40px; display: flex; gap: 8px;  scrollbar-width: none;}
+.blog-nav::-webkit-scrollbar { display: none; }
+.nav-btn { width: 28px; height: 28px; border: none; border-radius: 6px; background: rgba(0, 0, 0, 0.323); cursor: pointer; }
+.blog-carousel { display: flex; gap: 15px; overflow-x: auto; padding-bottom: 8px; scroll-behavior: smooth;
+    scrollbar-width: none;}
+.blog-card { min-width: 400px; background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); padding: 15px; border: #33333330 1px solid;}
+.blog-thumb { height: 200px; border-radius: 10px; background-size: cover; background-position: center; background-repeat: no-repeat; }
+
+/* Specific car images for each blog card */
+.blog-card:nth-child(1) .blog-thumb { background-image: url('../../carsImages/Tayota.jpg'); }
+.blog-card:nth-child(2) .blog-thumb { background-image: url('../../carsImages/Honda-Cvic.webp'); }
+.blog-card:nth-child(3) .blog-thumb { background-image: url('../../carsImages/Volkswagen-Polo.jpg'); }
+.blog-card:nth-child(4) .blog-thumb { background-image: url('../../carsImages/Bmw-X5.avif'); }
+.blog-card:nth-child(5) .blog-thumb { background-image: url('../../carsImages/Subaru-Forester.jpg'); }
+.blog-card:nth-child(6) .blog-thumb { background-image: url('../../carsImages/Nissan-Qashqai.jpg'); }
+.blog-card:nth-child(7) .blog-thumb { background-image: url('../../carsImages/Ford-Focus.jpg'); }
+.blog-card:nth-child(8) .blog-thumb { background-image: url('../../carsImages/Kia-Rio.jpg'); }
+.blog-card:nth-child(9) .blog-thumb { background-image: url('../../carsImages/Hyundai-Solaris.jpg'); }
+.blog-card:nth-child(10) .blog-thumb { background-image: url('../../carsImages/Volvo XC60.jpg'); }
+.blog-card:nth-child(11) .blog-thumb { background-image: url('../../carsImages/Mazda-CX-5.jpg'); }
+.blog-card:nth-child(12) .blog-thumb { background-image: url('../../carsImages/Mersedes-Benz.jpg'); }
+.blog-card:nth-child(13) .blog-thumb { background-image: url('../../carsImages/Lexus-RX.jpg'); }
+.blog-card:nth-child(14) .blog-thumb { background-image: url('../../carsImages/Skoda Octavia.jpg'); }
+.blog-card:nth-child(15) .blog-thumb { background-image: url('../../carsImages/Chevrolet-Cruze.jpg'); }
+.blog-card:nth-child(16) .blog-thumb { background-image: url('../../carsImages/Renault-Duster.jpg'); }
+.blog-card:nth-child(17) .blog-thumb { background-image: url('../../carsImages/Haval-F7.jpg'); }
+.blog-meta { color: #8a8a8a; font-size: 16px; margin-top: 6px; }
+.blog-title { font-weight: 700; margin-top: 4px; font-size: 20px;}
+.blog-sub { color: #666; font-size: 14px; }
+
+.blog-tags { display: flex; gap: 10px; margin-top: 10px; }
+.tag-btn { border: none; background: #f0f0f0; border-radius: 18px; padding: 8px 12px; cursor: pointer; }
+.tag-btn.active { background: black; color: #fff; }
+
+.salon-about { margin-top: 24px; }
+.salon-text { color: #666; }
+
+@media (max-width: 980px) {
+  .blog-carousel { scroll-snap-type: x mandatory; }
+  .blog-card { scroll-snap-align: start; }
+}
+
+/* Стили для функций AboutCompany.jsx */
+
+
+
+
+
+/* Блог секция */
+.blog-section {
+  background: #f8f9fa;
+  padding: 40px 0;
+  border-radius: 15px;
+  margin: 30px 0;
+}
+
+.blog-filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.blog-tag {
+  padding: 8px 16px;
+  background: white;
+  border: 2px solid #e9ecef;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.blog-tag:hover {
+  border-color: #007bff;
+  color: #007bff;
+}
+
+.blog-tag.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.blog-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+
+.blog-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.blog-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.blog-card-meta {
+  display: flex;
+  gap: 15px;
+  font-size: 12px;
+  color: #6c757d;
+  margin-bottom: 15px;
+}
+
+.blog-card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.blog-action-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+  color: #6c757d;
+}
+
+.blog-action-btn:hover {
+  background: #007bff;
+  color: white;
+}
+
+.blog-action-btn.like {
+  background: #dc3545;
+  color: white;
+}
+
+.blog-action-btn.like:hover {
+  background: #c82333;
+}
+
+.blog-action-btn.comment {
+  background: #28a745;
+  color: white;
+}
+
+.blog-action-btn.comment:hover {
+  background: #218838;
+}
+
+.blog-action-btn.share {
+  background: #17a2b8;
+  color: white;
+}
+
+.blog-action-btn.share:hover {
+  background: #138496;
+}
+
+/* Загрузка дополнительных статей */
+.load-more-section {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.load-more-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.load-more-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.load-more-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Подписка на блог */
+.blog-subscribe {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  padding: 30px;
+  border-radius: 15px;
+  color: white;
+  text-align: center;
+  margin: 30px 0;
+}
+
+.subscribe-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  margin: 15px 0;
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+}
+
+.subscribe-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+.subscribe-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.subscribe-btn:hover {
+  background: #218838;
+  transform: translateY(-2px);
+}
+
+/* Поиск по блогу */
+.blog-search {
+  margin-bottom: 30px;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 500px;
+  padding: 15px 20px;
+  border: 2px solid #e9ecef;
+  border-radius: 25px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* Сортировка блога */
+.blog-sort {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  align-items: center;
+}
+
+.sort-select {
+  padding: 10px 15px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+}
+
+.sort-select:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .blog-filters {
+    justify-content: center;
+  }
+  
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .blog-card-actions {
+    flex-wrap: wrap;
+  }
+  
+  .blog-action-btn {
+    flex: 1;
+    min-width: 80px;
+  }
+  
+  .video-player {
+    height: 250px;
+  }
+  
+  .play-button {
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+  }
+}
+
+

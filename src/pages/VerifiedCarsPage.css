@@ -1,0 +1,1074 @@
+/* Verified Cars Page Styles */
+@import '../styles/responsive.css';
+.verified-cars-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .verified-cars-container {
+    padding: 0 15px;
+  }
+  
+  .verified-cars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .verified-cars-container {
+    padding: 0 10px;
+  }
+  
+  .verified-cars-hero {
+    padding: 50px 0;
+  }
+  
+  .verified-cars-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .verified-cars-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .verified-cars-filters {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .verified-cars-container {
+    padding: 0 5px;
+  }
+  
+  .verified-cars-hero {
+    padding: 40px 0;
+  }
+  
+  .verified-cars-hero h1 {
+    font-size: 1.8rem;
+  }
+  
+  .verified-cars-card {
+    padding: 15px;
+  }
+}
+
+.verified-cars-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Breadcrumbs */
+.verified-cars-breadcrumbs {
+  padding: 20px 0;
+}
+
+/* Hero Section */
+.verified-cars-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 0;
+  color: white;
+  gap: 40px;
+}
+
+.verified-cars-hero-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.verified-cars-hero h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.verified-cars-hero-subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.verified-cars-hero-btn {
+  background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+  color: white;
+  border: none;
+  padding: 18px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(255, 107, 107, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.verified-cars-hero-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(255, 107, 107, 0.4);
+}
+
+.verified-cars-hero-visual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.verified-cars-hero-placeholder {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  padding: 60px 40px;
+  text-align: center;
+  color: white;
+  min-width: 300px;
+}
+
+.verified-cars-hero-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: #4ecdc4;
+}
+
+.verified-cars-hero-placeholder span {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* Controls Section */
+.verified-cars-controls {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.verified-cars-search-section {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.verified-cars-search-bar {
+  position: relative;
+  flex: 1;
+  min-width: 300px;
+}
+
+.verified-cars-search-bar input {
+  width: 100%;
+  padding: 15px 20px 15px 50px;
+  border: 2px solid #e1e8ed;
+  border-radius: 50px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.verified-cars-search-bar input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.verified-cars-search-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #8899a6;
+  font-size: 1.1rem;
+}
+
+.verified-cars-filter-toggle {
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.verified-cars-filter-toggle:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+}
+
+.verified-cars-sort-select {
+  padding: 15px 20px;
+  border: 2px solid #e1e8ed;
+  border-radius: 50px;
+  font-size: 1rem;
+  background: white;
+  cursor: pointer;
+  min-width: 200px;
+}
+
+.verified-cars-sort-select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+/* Filters Panel */
+.verified-cars-filters-panel {
+  margin-top: 30px;
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 15px;
+  border: 1px solid #e1e8ed;
+}
+
+.verified-cars-filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.verified-cars-filter-group h4 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.verified-cars-filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.verified-cars-filter-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  color: #34495e;
+}
+
+.verified-cars-filter-checkbox input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #667eea;
+}
+
+.verified-cars-price-range {
+  margin-top: 10px;
+}
+
+.verified-cars-price-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: #7f8c8d;
+}
+
+.verified-cars-price-range input[type="range"] {
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: #e1e8ed;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.verified-cars-price-range input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #667eea;
+  cursor: pointer;
+}
+
+.verified-cars-price-range input[type="range"]::-moz-range-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #667eea;
+  cursor: pointer;
+  border: none;
+}
+
+.verified-cars-reset-filters {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.verified-cars-reset-filters:hover {
+  background: #c0392b;
+  transform: translateY(-2px);
+}
+
+/* Results Info */
+.verified-cars-results-info {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  font-weight: 600;
+  color: #2c3e50;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Cars Grid */
+.verified-cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.verified-cars-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.verified-cars-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.verified-cars-card-image {
+  position: relative;
+  height: 220px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  overflow: hidden;
+}
+
+.verified-cars-car-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.verified-cars-card:hover .verified-cars-car-image {
+  transform: scale(1.05);
+}
+
+.verified-cars-placeholder-image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #7f8c8d;
+}
+
+.verified-cars-placeholder-image svg {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.verified-cars-verification-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: linear-gradient(45deg, #27ae60, #2ecc71);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  box-shadow: 0 4px 15px rgba(39, 174, 96, 0.3);
+}
+
+.verified-cars-card-content {
+  padding: 25px;
+}
+
+.verified-cars-card-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.verified-cars-card-price {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #e74c3c;
+  margin-bottom: 20px;
+}
+
+.verified-cars-card-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.verified-cars-spec-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.verified-cars-spec-item span {
+  color: #7f8c8d;
+}
+
+.verified-cars-spec-item strong {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.verified-cars-card-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.verified-cars-btn-details,
+.verified-cars-btn-book {
+  flex: 1;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.verified-cars-btn-details {
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  color: white;
+}
+
+.verified-cars-btn-details:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+}
+
+.verified-cars-btn-book {
+  background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+  color: white;
+}
+
+.verified-cars-btn-book:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 107, 107, 0.3);
+}
+
+/* Show More Button */
+.verified-cars-show-more {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.verified-cars-show-more button {
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.verified-cars-show-more button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+}
+
+/* Advantages Section */
+.verified-cars-advantages {
+  background: white;
+  border-radius: 25px;
+  padding: 60px 40px;
+  margin: 60px 0;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.verified-cars-advantages h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 50px;
+}
+
+.verified-cars-advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+.verified-cars-advantage-card {
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  transition: all 0.3s ease;
+}
+
+.verified-cars-advantage-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.verified-cars-advantage-card svg {
+  font-size: 3.5rem;
+  color: #667eea;
+  margin-bottom: 20px;
+}
+
+.verified-cars-advantage-card h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.verified-cars-advantage-card p {
+  color: #7f8c8d;
+  line-height: 1.6;
+}
+
+/* Process Section */
+.verified-cars-process {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 25px;
+  padding: 60px 40px;
+  margin: 60px 0;
+  color: white;
+}
+
+.verified-cars-process h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.verified-cars-process-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.verified-cars-process-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.verified-cars-step-icon {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.verified-cars-step-content h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.verified-cars-step-content p {
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+/* Reviews Section */
+.verified-cars-reviews {
+  background: white;
+  border-radius: 25px;
+  padding: 60px 40px;
+  margin: 60px 0;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.verified-cars-reviews h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 50px;
+}
+
+.verified-cars-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.verified-cars-review-card {
+  background: #f8f9fa;
+  border-radius: 20px;
+  padding: 30px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.verified-cars-review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.verified-cars-review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.verified-cars-review-info h4 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.verified-cars-review-info span {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+.verified-cars-review-rating {
+  display: flex;
+  gap: 3px;
+}
+
+.verified-cars-review-rating svg {
+  color: #f39c12;
+  font-size: 1.1rem;
+}
+
+.verified-cars-review-text {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.verified-cars-quote-icon {
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  font-size: 1.5rem;
+  color: #667eea;
+  opacity: 0.3;
+}
+
+.verified-cars-review-text p {
+  color: #34495e;
+  line-height: 1.6;
+  font-style: italic;
+  padding-left: 20px;
+}
+
+.verified-cars-review-date {
+  color: #95a5a6;
+  font-size: 0.85rem;
+  text-align: right;
+}
+
+/* FAQ Section */
+.verified-cars-faq {
+  background: white;
+  border-radius: 25px;
+  padding: 60px 40px;
+  margin: 60px 0;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.verified-cars-faq h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 50px;
+}
+
+.verified-cars-faq-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.verified-cars-faq-item {
+  border-bottom: 1px solid #e1e8ed;
+  margin-bottom: 20px;
+}
+
+.verified-cars-faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 25px 0;
+  text-align: left;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.verified-cars-faq-question:hover {
+  color: #667eea;
+}
+
+.verified-cars-faq-answer {
+  padding: 0 0 25px 0;
+  color: #7f8c8d;
+  line-height: 1.6;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Modal Styles */
+.verified-cars-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.verified-cars-modal {
+  background: white;
+  border-radius: 25px;
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+  from { opacity: 0; transform: scale(0.9) translateY(-20px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.verified-cars-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 30px 20px;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.verified-cars-modal-header h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.verified-cars-modal-header button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #95a5a6;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.verified-cars-modal-header button:hover {
+  background: #f8f9fa;
+  color: #e74c3c;
+}
+
+.verified-cars-modal-content {
+  padding: 30px;
+}
+
+.verified-cars-modal-image {
+  position: relative;
+  height: 250px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.verified-cars-modal-car-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.verified-cars-modal-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #7f8c8d;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.verified-cars-modal-placeholder svg {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.verified-cars-modal-verification {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: linear-gradient(45deg, #27ae60, #2ecc71);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.verified-cars-modal-price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #e74c3c;
+  margin-bottom: 25px;
+}
+
+.verified-cars-modal-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.verified-cars-modal-specs div {
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.verified-cars-modal-book {
+  width: 100%;
+  background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.verified-cars-modal-book:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 107, 107, 0.3);
+}
+
+/* Consultation Form */
+.verified-cars-consultation-form {
+  padding: 30px;
+}
+
+.verified-cars-form-group {
+  margin-bottom: 25px;
+}
+
+.verified-cars-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.verified-cars-form-group input,
+.verified-cars-form-group select {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #e1e8ed;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.verified-cars-form-group input:focus,
+.verified-cars-form-group select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.verified-cars-submit-btn {
+  width: 100%;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.verified-cars-submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .verified-cars-container {
+    padding: 0 15px;
+  }
+  
+  .verified-cars-hero h1 {
+    font-size: 3rem;
+  }
+  
+  .verified-cars-grid {
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .verified-cars-hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 0;
+  }
+  
+  .verified-cars-hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .verified-cars-search-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .verified-cars-search-bar {
+    min-width: auto;
+  }
+  
+  .verified-cars-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .verified-cars-advantages,
+  .verified-cars-process,
+  .verified-cars-reviews,
+  .verified-cars-faq {
+    padding: 40px 20px;
+  }
+  
+  .verified-cars-advantages h2,
+  .verified-cars-process h2,
+  .verified-cars-reviews h2,
+  .verified-cars-faq h2 {
+    font-size: 2rem;
+  }
+  
+  .verified-cars-modal {
+    margin: 10px;
+    max-width: none;
+  }
+  
+  .verified-cars-modal-content {
+    padding: 20px;
+  }
+  
+  .verified-cars-modal-specs {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .verified-cars-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .verified-cars-hero-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .verified-cars-card-specs {
+    grid-template-columns: 1fr;
+  }
+  
+  .verified-cars-card-actions {
+    flex-direction: column;
+  }
+  
+  .verified-cars-advantages-grid,
+  .verified-cars-process-steps,
+  .verified-cars-reviews-grid {
+    grid-template-columns: 1fr;
+  }
+}

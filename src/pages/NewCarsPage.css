@@ -1,0 +1,631 @@
+/* New Cars Page Styles */
+@import '../styles/responsive.css';
+.new-cars-page {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.new-cars-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+.new-cars-hero {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.new-cars-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.new-cars-subtitle {
+  font-size: 1.3rem;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Controls Section */
+.new-cars-controls {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin: 30px 0;
+}
+
+.new-cars-search-section {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.new-cars-search-bar {
+  position: relative;
+  flex: 1;
+}
+
+.new-cars-search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6c757d;
+}
+
+.new-cars-search-bar input {
+  width: 100%;
+  padding: 12px 15px 12px 45px;
+  border: 2px solid #e9ecef;
+  border-radius: 25px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.new-cars-search-bar input:focus {
+  outline: none;
+  border-color: #6c5ce7;
+}
+
+.new-cars-filter-toggle {
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.3s ease;
+}
+
+.new-cars-filter-toggle:hover {
+  background: #5a4fcf;
+}
+
+.new-cars-sort-select {
+  padding: 12px 15px;
+  border: 2px solid #e9ecef;
+  border-radius: 25px;
+  background: white;
+  cursor: pointer;
+}
+
+/* Filters Panel */
+.new-cars-filters-panel {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.new-cars-filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.new-cars-filter-group h4 {
+  margin-bottom: 15px;
+  color: #2d3436;
+  font-weight: 600;
+}
+
+.new-cars-filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.new-cars-filter-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.new-cars-price-range {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.new-cars-price-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.new-cars-reset-filters {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.new-cars-reset-filters:hover {
+  background: #c82333;
+}
+
+/* Results Info */
+.new-cars-results-info {
+  margin: 20px 0;
+  text-align: center;
+  color: #6c757d;
+}
+
+/* Car Cards Grid */
+.new-cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.new-cars-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.new-cars-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.new-cars-card-image {
+  height: 200px;
+  background: #f8f9fa;
+  border-radius: 12px 12px 0 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.new-cars-car-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease;
+}
+
+.new-cars-card:hover .new-cars-car-image {
+  transform: scale(1.05);
+}
+
+.new-cars-placeholder-image {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #6c757d;
+  font-size: 3rem;
+}
+
+.new-cars-placeholder-image span {
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+.new-cars-card-content {
+  padding: 20px;
+}
+
+.new-cars-card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #2d3436;
+}
+
+.new-cars-card-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #6c5ce7;
+  margin-bottom: 15px;
+}
+
+.new-cars-card-specs {
+  margin-bottom: 20px;
+}
+
+.new-cars-spec-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.new-cars-spec-item span {
+  color: #6c757d;
+}
+
+.new-cars-card-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.new-cars-btn-details,
+.new-cars-btn-book {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.new-cars-btn-details {
+  background: #6c5ce7;
+  color: white;
+}
+
+.new-cars-btn-details:hover {
+  background: #5a4fcf;
+}
+
+.new-cars-btn-book {
+  background: #00b894;
+  color: white;
+}
+
+.new-cars-btn-book:hover {
+  background: #00a085;
+}
+
+/* Show More Button */
+.new-cars-show-more {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.new-cars-show-more button {
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.new-cars-show-more button:hover {
+  background: #5a4fcf;
+}
+
+/* Advantages Section */
+.new-cars-advantages {
+  background: white;
+  padding: 60px 30px;
+  border-radius: 15px;
+  margin: 40px 0;
+  text-align: center;
+}
+
+.new-cars-advantages h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #2d3436;
+}
+
+.new-cars-advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.new-cars-advantage-card {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.new-cars-advantage-card svg {
+  font-size: 3rem;
+  color: #6c5ce7;
+  margin-bottom: 20px;
+}
+
+.new-cars-advantage-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: #2d3436;
+}
+
+.new-cars-advantage-card p {
+  color: #6c757d;
+  line-height: 1.6;
+}
+
+/* Calculator Section */
+.new-cars-calculator {
+  background: linear-gradient(135deg, #a29bfe 0%, #6c5ce7 100%);
+  color: white;
+  padding: 60px 30px;
+  border-radius: 15px;
+  margin: 40px 0;
+}
+
+.new-cars-calculator h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.new-cars-calculator-inputs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.new-cars-input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.new-cars-input-group input,
+.new-cars-input-group select {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.new-cars-calculate-btn {
+  background: white;
+  color: #6c5ce7;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+.new-cars-calculate-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.new-cars-calculator-result {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+.new-cars-calculator-result h3 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.new-cars-result-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Consultation Section */
+.new-cars-consultation {
+  background: linear-gradient(135deg, #fd79a8 0%, #e84393 100%);
+  color: white;
+  padding: 60px 30px;
+  border-radius: 15px;
+  text-align: center;
+  margin: 40px 0;
+}
+
+.new-cars-consultation h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.new-cars-consultation p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.new-cars-consultation-btn {
+  background: white;
+  color: #e84393;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.new-cars-consultation-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Modal Styles */
+.new-cars-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.new-cars-modal {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.new-cars-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.new-cars-modal-header h3 {
+  font-size: 1.5rem;
+  color: #2d3436;
+}
+
+.new-cars-modal-header button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #6c757d;
+  cursor: pointer;
+}
+
+.new-cars-modal-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 25px;
+}
+
+.new-cars-modal-image {
+  background: #f8f9fa;
+  border-radius: 10px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #6c757d;
+  overflow: hidden;
+}
+
+.new-cars-modal-car-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+}
+
+.new-cars-modal-image svg {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.new-cars-modal-price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #6c5ce7;
+  margin-bottom: 20px;
+}
+
+.new-cars-modal-specs div {
+  margin-bottom: 8px;
+  padding: 5px 0;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+/* Consultation Form */
+.new-cars-consultation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.new-cars-form-group input,
+.new-cars-form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.new-cars-submit-btn {
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.new-cars-submit-btn:hover {
+  background: #5a4fcf;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .new-cars-title {
+    font-size: 2rem;
+  }
+  
+  .new-cars-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .new-cars-search-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .new-cars-filters-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .new-cars-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .new-cars-modal-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .new-cars-calculator-inputs {
+    grid-template-columns: 1fr;
+  }
+}

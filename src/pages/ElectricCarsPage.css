@@ -1,0 +1,873 @@
+/* Electric Cars Page Styles */
+@import '../styles/responsive.css';
+.electric-cars-page {
+  min-height: 100vh;
+}
+
+.electric-cars-container {
+  max-width: 1410px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+.electric-cars-hero {
+  background: linear-gradient(135deg, #00b894 0%, #00cec9 100%);
+  color: white;
+  padding: 80px 80px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  border-radius: 25px;
+}
+
+.electric-cars-hero-content {
+  flex: 1;
+}
+
+.electric-cars-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.electric-cars-subtitle {
+  font-size: 1.4rem;
+  opacity: 0.9;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+.electric-cars-hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.electric-cars-hero-btn {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.electric-cars-hero-btn.primary {
+  background: white;
+  color: #00b894;
+}
+
+.electric-cars-hero-btn.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.3);
+}
+
+.electric-cars-hero-btn.secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.electric-cars-hero-btn.secondary:hover {
+  background: white;
+  color: #00b894;
+}
+
+.electric-cars-hero-visual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.electric-cars-hero-placeholder {
+  width: 300px;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(10px);
+}
+
+.electric-cars-hero-icon {
+  font-size: 4rem;
+  margin-bottom: 15px;
+  animation: electric-pulse 2s infinite;
+}
+
+@keyframes electric-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+/* Controls Section */
+.electric-cars-controls {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin: 30px 0;
+}
+
+.electric-cars-search-section {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.electric-cars-search-bar {
+  position: relative;
+  flex: 1;
+}
+
+.electric-cars-search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6c757d;
+}
+
+.electric-cars-search-bar input {
+  width: 100%;
+  padding: 12px 15px 12px 45px;
+  border: 2px solid #e9ecef;
+  border-radius: 25px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.electric-cars-search-bar input:focus {
+  outline: none;
+  border-color: #00b894;
+}
+
+.electric-cars-filter-toggle {
+  background: #00b894;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.3s ease;
+}
+
+.electric-cars-filter-toggle:hover {
+  background: #00a085;
+}
+
+.electric-cars-sort-select {
+  padding: 12px 15px;
+  border: 2px solid #e9ecef;
+  border-radius: 25px;
+  background: white;
+  cursor: pointer;
+}
+
+/* Filters Panel */
+.electric-cars-filters-panel {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.electric-cars-filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.electric-cars-filter-group h4 {
+  margin-bottom: 15px;
+  color: #2d3436;
+  font-weight: 600;
+}
+
+.electric-cars-filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.electric-cars-filter-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.electric-cars-range-filter,
+.electric-cars-price-range,
+.electric-cars-power-range {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.electric-cars-range-labels,
+.electric-cars-price-labels,
+.electric-cars-power-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.electric-cars-reset-filters {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.electric-cars-reset-filters:hover {
+  background: #c82333;
+}
+
+/* Results Info */
+.electric-cars-results-info {
+  margin: 20px 0;
+  text-align: center;
+  color: #6c757d;
+  font-size: 1.1rem;
+}
+
+/* Car Cards Grid */
+.electric-cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.electric-cars-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.electric-cars-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.electric-cars-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.electric-cars-card-image {
+  height: 200px;
+  background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+  border-radius: 12px 12px 0 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.electric-cars-car-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease;
+}
+
+.electric-cars-card:hover .electric-cars-car-image {
+  transform: scale(1.05);
+}
+
+.electric-cars-placeholder-image {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 3rem;
+}
+
+.electric-cars-placeholder-image span {
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+.electric-cars-card-content {
+  padding: 20px;
+}
+
+.electric-cars-card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #2d3436;
+}
+
+.electric-cars-card-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #00b894;
+  margin-bottom: 15px;
+}
+
+.electric-cars-card-specs {
+  margin-bottom: 20px;
+}
+
+.electric-cars-spec-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  padding: 5px 0;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+.electric-cars-spec-item span {
+  color: #6c757d;
+}
+
+.electric-cars-card-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.electric-cars-btn-details,
+.electric-cars-btn-test-drive {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.electric-cars-btn-details {
+  background: #00b894;
+  color: white;
+}
+
+.electric-cars-btn-details:hover {
+  background: #00a085;
+}
+
+.electric-cars-btn-test-drive {
+  background: #6c5ce7;
+  color: white;
+}
+
+.electric-cars-btn-test-drive:hover {
+  background: #5a4fcf;
+}
+
+/* Show More Button */
+.electric-cars-show-more {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.electric-cars-show-more button {
+  background: #00b894;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.electric-cars-show-more button:hover {
+  background: #00a085;
+}
+
+/* Advantages Section */
+.electric-cars-advantages {
+  background: white;
+  padding: 60px 30px;
+  border-radius: 15px;
+  margin: 40px 0;
+  text-align: center;
+}
+
+.electric-cars-advantages h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #2d3436;
+}
+
+.electric-cars-advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.electric-cars-advantage-card {
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.electric-cars-advantage-card:hover {
+  transform: translateY(-5px);
+}
+
+.electric-cars-advantage-card svg {
+  font-size: 3rem;
+  color: #00b894;
+  margin-bottom: 20px;
+}
+
+.electric-cars-advantage-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: #2d3436;
+}
+
+.electric-cars-advantage-card p {
+  color: #6c757d;
+  line-height: 1.6;
+}
+
+/* Calculator Section */
+.electric-cars-calculator {
+  background: linear-gradient(135deg, #00b894 0%, #00cec9 100%);
+  color: white;
+  padding: 60px 30px;
+  border-radius: 15px;
+  margin: 40px 0;
+}
+
+.electric-cars-calculator h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.electric-cars-calculator-inputs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.electric-cars-input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.electric-cars-input-group input,
+.electric-cars-input-group select {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.electric-cars-calculate-btn {
+  background: white;
+  color: #00b894;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+.electric-cars-calculate-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.electric-cars-calculator-result {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+.electric-cars-calculator-result h3 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.electric-cars-result-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.electric-cars-result-item .savings {
+  color: #fdcb6e;
+  font-size: 1.2rem;
+}
+
+/* Infrastructure Section */
+.electric-cars-infrastructure {
+  background: white;
+  padding: 60px 30px;
+  border-radius: 15px;
+  margin: 40px 0;
+}
+
+.electric-cars-infrastructure h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #2d3436;
+}
+
+.electric-cars-infrastructure-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.electric-cars-map-placeholder {
+  height: 300px;
+  background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.electric-cars-map-icon {
+  font-size: 4rem;
+  margin-bottom: 15px;
+}
+
+.electric-cars-map-placeholder p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.electric-cars-infrastructure-info h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #2d3436;
+}
+
+.electric-cars-infrastructure-info p {
+  font-size: 1.1rem;
+  color: #6c757d;
+  margin-bottom: 20px;
+}
+
+.electric-cars-infrastructure-info ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.electric-cars-infrastructure-info li {
+  padding: 8px 0;
+  color: #2d3436;
+  position: relative;
+  padding-left: 20px;
+}
+
+.electric-cars-infrastructure-info li:before {
+  content: '⚡';
+  position: absolute;
+  left: 0;
+  color: #00b894;
+}
+
+.electric-cars-find-station-btn {
+  background: #00b894;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.3s ease;
+}
+
+.electric-cars-find-station-btn:hover {
+  background: #00a085;
+}
+
+/* FAQ Section */
+.electric-cars-faq {
+  background: white;
+  padding: 60px 30px;
+  border-radius: 15px;
+  margin: 40px 0;
+}
+
+.electric-cars-faq h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #2d3436;
+}
+
+.electric-cars-faq-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.electric-cars-faq-item {
+  border-bottom: 1px solid #e9ecef;
+  margin-bottom: 10px;
+}
+
+.electric-cars-faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 20px 0;
+  text-align: left;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2d3436;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: color 0.3s ease;
+}
+
+.electric-cars-faq-question:hover {
+  color: #00b894;
+}
+
+.electric-cars-faq-answer {
+  padding: 0 0 20px 0;
+  color: #6c757d;
+  line-height: 1.6;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Modal Styles */
+.electric-cars-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.electric-cars-modal {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.electric-cars-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.electric-cars-modal-header h3 {
+  font-size: 1.5rem;
+  color: #2d3436;
+}
+
+.electric-cars-modal-header button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #6c757d;
+  cursor: pointer;
+}
+
+.electric-cars-modal-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 25px;
+}
+
+.electric-cars-modal-image {
+  background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+  border-radius: 10px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  overflow: hidden;
+}
+
+.electric-cars-modal-car-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+}
+
+.electric-cars-modal-image svg {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.electric-cars-modal-price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #00b894;
+  margin-bottom: 20px;
+}
+
+.electric-cars-modal-specs div {
+  margin-bottom: 8px;
+  padding: 5px 0;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+.electric-cars-modal-test-drive {
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  transition: background 0.3s ease;
+}
+
+.electric-cars-modal-test-drive:hover {
+  background: #5a4fcf;
+}
+
+/* Consultation Form */
+.electric-cars-consultation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.electric-cars-form-group input,
+.electric-cars-form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.electric-cars-submit-btn {
+  background: #00b894;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.electric-cars-submit-btn:hover {
+  background: #00a085;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .electric-cars-title {
+    font-size: 2.5rem;
+  }
+  
+  .electric-cars-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .electric-cars-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .electric-cars-hero-buttons {
+    justify-content: center;
+  }
+  
+  .electric-cars-search-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .electric-cars-filters-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .electric-cars-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .electric-cars-modal-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .electric-cars-calculator-inputs {
+    grid-template-columns: 1fr;
+  }
+  
+  .electric-cars-infrastructure-content {
+    grid-template-columns: 1fr;
+  }
+}
